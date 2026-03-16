@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ArrowRight, Check, Star, Globe, Smartphone, Zap, ShieldCheck, MapPin, Calendar, MessageSquare, BarChart3, Users, ChevronDown, ChevronUp } from 'lucide-react';
+import { ArrowRight, Check, Star, Globe, Smartphone, Zap, ShieldCheck, MapPin, Calendar, MessageSquare, BarChart3 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Button } from '../components/ui/Button';
 import { FAQItem } from '../components/FAQItem';
